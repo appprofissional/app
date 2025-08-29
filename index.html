@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AplicativosPro - Software Profissional para Psicoterapeutas, Nutricionistas, Personal Trainers e Coaches</title>
+    <meta name="description" content="Aplicativos digitais especializados para profissionais da saúde e bem-estar. Software para psicoterapeutas, nutricionistas, personal trainers, coaches e fisioterapeutas.">
+    <meta name="keywords" content="software profissional, ferramenta psicoterapeuta, software nutricionista, app personal trainer, ferramenta coach, software consultório">
+    <meta name="author" content="AplicativosPro">
+    <meta property="og:title" content="AplicativosPro - Software Especializado para Profissionais">
+    <meta property="og:description" content="Revolucione sua prática profissional com nossos aplicativos digitais especializados.">
+    <meta property="og:type" content="website">
+    <meta name="robots" content="index, follow">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        
+        .gradient-card {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+        }
+        
+        .gradient-card-2 {
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+        }
+        
+        .gradient-card-3 {
+            background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
+        }
+        
+        .gradient-card-4 {
+            background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);
+        }
+        
+        .gradient-card-5 {
+            background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+        }
+        
+        .pulse-animation {
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+        
+        .professional-card {
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+        
+        .professional-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        
+        .whatsapp-btn {
+            background: linear-gradient(135deg, #25D366, #128C7E);
+            transition: all 0.3s ease;
+        }
+        
+        .whatsapp-btn:hover {
+            background: linear-gradient(135deg, #128C7E, #075E54);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(37, 211, 102, 0.3);
+        }
+        
+        .feature-icon {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        .stats-counter {
+            font-size: 3rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        /* Modal Styles */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.5);
+        }
+        
+        .modal-content {
+            background-color: white;
+            margin: 5% auto;
+            padding: 0;
+            border-radius: 15px;
+            width: 90%;
+            max-width: 800px;
+            max-height: 90vh;
+            overflow-y: auto;
+        }
+        
+        .close {
+            color: #aaa;
+            float: right;
+            font-size: 28px;
+            font-weight: bold;
+            padding: 20px;
+            cursor: pointer;
+        }
+        
+        .close:hover {
+            color: black;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-['Inter']">
+
+    <!-- Header -->
+    <header class="gradient-bg text-white py-4 sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-4 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <div class="w-10 h-10 bg-white rounded-full flex items-center justify-center">
+                    <span class="text-2xl">🚀</span>
+                </div>
+                <span class="text-xl font-bold">AplicativosPro</span>
+            </div>
+            <a href="https://wa.me/5512997902394" class="whatsapp-btn text-white px-6 py-2 rounded-full text-sm font-semibold">
+                📱 WhatsApp
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="gradient-bg text-white py-20">
+        <div class="max-w-6xl mx-auto px-4 text-center">
+            <h1 class="text-5xl font-bold mb-6 leading-tight">
+                Aplicativos Digitais que <span class="text-yellow-300">Revolucionam</span><br>
+                Sua Prática Profissional
+            </h1>
+            <p class="text-xl mb-8 text-blue-100 max-w-4xl mx-auto">
+                Software especializado para <strong>Psicoterapeutas, Nutricionistas, Personal Trainers, Coaches e Fisioterapeutas</strong>. 
+                Aumente a produtividade, engaje seus clientes e potencialize seus resultados.
+            </p>
+            
+            <div class="grid md:grid-cols-4 gap-6 mb-8">
+                <div class="text-center">
+                    <div class="stats-counter">500+</div>
+                    <div class="text-blue-100">Profissionais Ativos</div>
+                </div>
+                <div class="text-center">
+                    <div class="stats-counter">95%</div>
+                    <div class="text-blue-100">Satisfação</div>
+                </div>
+                <div class="text-center">
+                    <div class="stats-counter">70%</div>
+                    <div class="text-blue-100">Mais Produtividade</div>
+                </div>
+                <div class="text-center">
+                    <div class="stats-counter">100%</div>
+                    <div class="text-blue-100">Offline & Seguro</div>
+                </div>
+            </div>
+            
+            <a href="#profissionais" class="pulse-animation bg-yellow-400 text-gray-800 px-12 py-4 rounded-full text-xl font-bold hover:bg-yellow-300 transition-all">
+                Escolha Sua Área
+            </a>
+        </div>
+    </section>
+
+    <!-- Professionals Section -->
+    <section id="profissionais" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">
+                    Escolha Sua Área Profissional
+                </h2>
+                <p class="text-xl text-gray-600">
+                    Aplicativos especializados para cada tipo de profissional
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Psicoterapeuta -->
+                <div class="professional-card gradient-card text-white p-8 rounded-2xl" onclick="openModal('psicoterapeuta')">
+                    <div class="text-6xl mb-4 text-center">🧠</div>
+                    <h3 class="text-2xl font-bold mb-4 text-center">Psicoterapeutas</h3>
+                    <p class="text-center mb-6 text-blue-100">
+                        AutoConhecimento Pro: Questionário + Diário de Pensamentos + Relatórios
+                    </p>
+                    <div class="space-y-2 text-sm">
+                        <div class="flex items-center">
+                            <span class="mr-2">✓</span>
+                            <span>Sessões 70% mais produtivas</span>
+                        </div>
+                        <div class="flex items-center">
+                            <span class="mr-2">✓</span>
+                            <span>Pacientes mais engajados</span>
+                        </div>
+                        <div class="flex items-center">
+                            <span class="mr-2">✓</span>
+                            <span>Relatórios automáticos</span>
+                        </div>
+                    </div>
+                    <div class="text-center mt-6">
+                        <div class="text-2xl font-bold">R$ 97</div>
+                        <div class="text-sm opacity-75">de R$ 297</div>
+                    </div>
+                </div>
+
+                <!-- Nutricionista -->
+                <div class="professional-card gradient-card-2 text-white p-8 rounded-2xl" onclick="openModal('nutricionista')">
+                    <div class="text-6xl mb-4 text-center">🥗</div>
+                    <h3 class="text-2xl font-bold mb-4 text-center">Nutricionistas</h3>
+                    <p class="text-center mb-6 text-blue-100">
+                        NutriDiário Pro: Registro Alimentar + Análise + Relatórios
+                    </p>
+                    <div class="space-y-2 text-sm">
+                        <div class="flex items-center">
+                            <span class="mr-2">✓</span>
+                            <span>Pacientes registram tudo</span>
+                        </div>
+                        <div class="flex items-center">
+                            <span class="mr-2">✓</span>
+                            <span>Análise nutricional automática</span>
+                        </div>
+                        <div class="flex items-center">
+                            <span class="mr-2">✓</span>
+                            <span>Acompanhamento preciso</span>
+                        </div>
+                    </div>
+                    <div class="text-center mt-6">
+                        <div class="text-2xl font-bold">R$ 87</div>
+                        <div class="text-sm opacity-75">de R$ 247</div>
+                    </div>
+                </div>
+
+                <!-- Personal Trainer -->
+                <div class="professional-card gradient-card-3 text-white p-8 rounded-2xl" onclick="openModal('personal')">
+                    <div class="text-6xl mb-4 text-center">💪</div>
+                    <h3 class="text-2xl font-bold mb-4 text-center">Personal Trainers</h3>
+                    <p class="text-center mb-6 text-blue-100">
+                        FitTracker Pro: Treinos + Evolução + Medidas + Fotos
+                    </p>
+                    <div class="space-y-2 text-sm">
+                        <div class="flex items-center">
+                            <span class="mr-2">✓</span>
+                            <span>Alunos fazem exercícios</span>
+                        </div>
+                        <div class="flex items-center">
+                            <span class="mr-2">✓</span>
+                            <span>Evolução visual clara</span>
+                        </div>
+                        <div class="flex items-center">
+                            <span class="mr-2">✓</span>
+                            <span>Motivação aumentada</span>
+                        </div>
+                    </div>
+                    <div class="text-center mt-6">
+                        <div class="text-2xl font-bold">R$ 97</div>
+                        <div class="text-sm opacity-75">de R$ 277</div>
+                    </div>
+                </div>
+
+                <!-- Coach -->
+                <div class="professional-card gradient-card-4 text-white p-8 rounded-2xl" onclick="openModal('coach')">
+                    <div class="text-6xl mb-4 text-center">🎯</div>
+                    <h3 class="text-2xl font-bold mb-4 text-center">Coaches</h3>
+                    <p class="text-center mb-6 text-blue-100">
+                        GoalTracker Pro: Metas + Planos + Acompanhamento + Resultados
+                    </p>
+                    <div class="space-y-2 text-sm">
+                        <div class="flex items-center">
+                            <span class="mr-2">✓</span>
+                            <span>Clientes cumprem metas</span>
+                        </div>
+                        <div class="flex items-center">
+                            <span class="mr-2">✓</span>
+                            <span>Progresso mensurável</span>
+                        </div>
+                        <div class="flex items-center">
+                            <span class="mr-2">✓</span>
+                            <span>Resultados comprovados</span>
+                        </div>
+                    </div>
+                    <div class="text-center mt-6">
+                        <div class="text-2xl font-bold">R$ 127</div>
+                        <div class="text-sm opacity-75">de R$ 297</div>
+                    </div>
+                </div>
+
+                <!-- Fisioterapeuta -->
+                <div class="professional-card gradient-card-5 text-gray-800 p-8 rounded-2xl" onclick="openModal('fisioterapeuta')">
+                    <div class="text-6xl mb-4 text-center">🏥</div>
+                    <h3 class="text-2xl font-bold mb-4 text-center">Fisioterapeutas</h3>
+                    <p class="text-center mb-6 text-gray-600">
+                        FisioTracker Pro: Exercícios + Dor + Evolução + Relatórios
+                    </p>
+                    <div class="space-y-2 text-sm">
+                        <div class="flex items-center">
+                            <span class="mr-2">✓</span>
+                            <span>Exercícios feitos em casa</span>
+                        </div>
+                        <div class="flex items-center">
+                            <span class="mr-2">✓</span>
+                            <span>Controle de dor preciso</span>
+                        </div>
+                        <div class="flex items-center">
+                            <span class="mr-2">✓</span>
+                            <span>Recuperação acelerada</span>
+                        </div>
+                    </div>
+                    <div class="text-center mt-6">
+                        <div class="text-2xl font-bold">R$ 97</div>
+                        <div class="text-sm opacity-75">de R$ 267</div>
+                    </div>
+                </div>
+
+                <!-- Em Breve -->
+                <div class="professional-card bg-gray-200 text-gray-600 p-8 rounded-2xl opacity-75">
+                    <div class="text-6xl mb-4 text-center">🔜</div>
+                    <h3 class="text-2xl font-bold mb-4 text-center">Mais Especialidades</h3>
+                    <p class="text-center mb-6">
+                        Médicos, Dentistas, Veterinários e muito mais em desenvolvimento
+                    </p>
+                    <div class="text-center">
+                        <a href="https://wa.me/5512997902394?text=Gostaria%20de%20sugerir%20uma%20nova%20especialidade!" class="bg-gray-400 text-white px-6 py-2 rounded-lg">
+                            Sugerir Especialidade
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="py-16 bg-gray-100">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">
+                Por Que Escolher AplicativosPro?
+            </h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-xl shadow-lg text-center">
+                    <div class="text-5xl feature-icon mb-4">🔒</div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">100% Seguro e Privado</h3>
+                    <p class="text-gray-600">Funciona offline, dados ficam no dispositivo do cliente. Totalmente adequado à LGPD.</p>
+                </div>
+                
+                <div class="bg-white p-8 rounded-xl shadow-lg text-center">
+                    <div class="text-5xl feature-icon mb-4">⚡</div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">Resultados Imediatos</h3>
+                    <p class="text-gray-600">Seus clientes ficam mais engajados desde a primeira semana de uso.</p>
+                </div>
+                
+                <div class="bg-white p-8 rounded-xl shadow-lg text-center">
+                    <div class="text-5xl feature-icon mb-4">🎯</div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">Especializado</h3>
+                    <p class="text-gray-600">Cada aplicativo é desenvolvido especificamente para sua área profissional.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-16 bg-white">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">
+                O Que Dizem os Profissionais
+            </h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-gray-50 p-6 rounded-xl">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-purple-600 rounded-full flex items-center justify-center text-white font-bold">DR</div>
+                        <div class="ml-3">
+                            <h4 class="font-semibold">Dra. Renata Silva</h4>
+                            <p class="text-sm text-gray-600">Psicoterapeuta - SP</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 italic">"Revolucionou minha prática! Pacientes chegam preparados e as sessões rendem muito mais."</p>
+                    <div class="text-yellow-500 mt-3">⭐⭐⭐⭐⭐</div>
+                </div>
+                
+                <div class="bg-gray-50 p-6 rounded-xl">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center text-white font-bold">MC</div>
+                        <div class="ml-3">
+                            <h4 class="font-semibold">Marcos Costa</h4>
+                            <p class="text-sm text-gray-600">Nutricionista - RJ</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 italic">"Meus pacientes finalmente registram tudo que comem. Os resultados melhoraram 80%!"</p>
+                    <div class="text-yellow-500 mt-3">⭐⭐⭐⭐⭐</div>
+                </div>
+                
+                <div class="bg-gray-50 p-6 rounded-xl">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-green-600 rounded-full flex items-center justify-center text-white font-bold">AS</div>
+                        <div class="ml-3">
+                            <h4 class="font-semibold">Ana Santos</h4>
+                            <p class="text-sm text-gray-600">Personal Trainer - MG</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 italic">"Meus alunos agora fazem os exercícios em casa e vejo a evolução real!"</p>
+                    <div class="text-yellow-500 mt-3">⭐⭐⭐⭐⭐</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-16 gradient-bg text-white text-center">
+        <div class="max-w-4xl mx-auto px-4">
+            <h2 class="text-3xl font-bold mb-4">
+                Pronto Para Revolucionar Sua Prática Profissional?
+            </h2>
+            <p class="text-xl mb-8 text-blue-100">
+                Escolha sua especialidade e comece hoje mesmo!
+            </p>
+            
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#profissionais" class="bg-yellow-400 text-gray-800 px-12 py-4 rounded-full text-xl font-bold hover:bg-yellow-300 transition-all">
+                    Ver Aplicativos
+                </a>
+                
+                <a href="https://wa.me/5512997902394?text=Olá!%20Gostaria%20de%20conhecer%20os%20aplicativos%20profissionais%20disponíveis!" class="whatsapp-btn text-white px-12 py-4 rounded-full text-xl font-bold">
+                    📱 Falar no WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <div class="mb-4">
+                <span class="text-xl font-bold">AplicativosPro - Software Especializado para Profissionais</span>
+            </div>
+            <div class="text-sm text-gray-400">
+                <p>Suporte especializado: +55 (12) 99790-2394</p>
+                <p class="mt-2">Aplicativos para psicoterapeutas, nutricionistas, personal trainers, coaches e fisioterapeutas</p>
+                <p class="mt-4">© 2024 AplicativosPro. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modals -->
+    <!-- Modal Psicoterapeuta -->
+    <div id="modal-psicoterapeuta" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('psicoterapeuta')">&times;</span>
+            <div class="gradient-card text-white p-8">
+                <div class="text-center">
+                    <div class="text-6xl mb-4">🧠</div>
+                    <h2 class="text-3xl font-bold mb-4">AutoConhecimento Pro</h2>
+                    <p class="text-xl mb-6">Para Psicoterapeutas</p>
+                </div>
+            </div>
+            <div class="p-8">
+                <h3 class="text-2xl font-bold mb-4">O que está incluído:</h3>
+                <div class="grid md:grid-cols-2 gap-6 mb-8">
+                    <div>
+                        <h4 class="font-semibold mb-2">📋 Questionário Profundo</h4>
+                        <ul class="text-sm text-gray-600 space-y-1">
+                            <li>• 20 perguntas estratégicas</li>
+                            <li>• Autoestima e autoconceito</li>
+                            <li>• Padrões de relacionamento</li>
+                            <li>• Gatilhos emocionais</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold mb-2">📝 Diário de Pensamentos</h4>
+                        <ul class="text-sm text-gray-600 space-y-1">
+                            <li>• Registro de situações</li>
+                            <li>• Pensamentos automáticos</li>
+                            <li>• Intensidade emocional</li>
+                            <li>• Reestruturação cognitiva</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="text-center">
+                    <div class="text-3xl font-bold text-green-600 mb-2">R$ 97</div>
+                    <div class="text-gray-500 line-through mb-4">De R$ 297</div>
+                    <a href="https://wa.me/5512997902394?text=Quero%20o%20AutoConhecimento%20Pro%20para%20Psicoterapeutas%20por%20R$%2097!" class="whatsapp-btn text-white px-8 py-3 rounded-lg font-semibold inline-flex items-center space-x-2">
+                        <span>📱</span>
+                        <span>Comprar Agora</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Nutricionista -->
+    <div id="modal-nutricionista" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('nutricionista')">&times;</span>
+            <div class="gradient-card-2 text-white p-8">
+                <div class="text-center">
+                    <div class="text-6xl mb-4">🥗</div>
+                    <h2 class="text-3xl font-bold mb-4">NutriDiário Pro</h2>
+                    <p class="text-xl mb-6">Para Nutricionistas</p>
+                </div>
+            </div>
+            <div class="p-8">
+                <h3 class="text-2xl font-bold mb-4">O que está incluído:</h3>
+                <div class="grid md:grid-cols-2 gap-6 mb-8">
+                    <div>
+                        <h4 class="font-semibold mb-2">📊 Registro Alimentar</h4>
+                        <ul class="text-sm text-gray-600 space-y-1">
+                            <li>• Diário de refeições completo</li>
+                            <li>• Horários e quantidades</li>
+                            <li>• Sensações e sintomas</li>
+                            <li>• Fotos dos pratos</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold mb-2">📈 Análise Nutricional</h4>
+                        <ul class="text-sm text-gray-600 space-y-1">
+                            <li>• Relatórios automáticos</li>
+                            <li>• Padrões alimentares</li>
+                            <li>• Evolução de peso</li>
+                            <li>• Metas nutricionais</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="text-center">
+                    <div class="text-3xl font-bold text-green-600 mb-2">R$ 87</div>
+                    <div class="text-gray-500 line-through mb-4">De R$ 247</div>
+                    <a href="https://wa.me/5512997902394?text=Quero%20o%20NutriDiário%20Pro%20para%20Nutricionistas%20por%20R$%2087!" class="whatsapp-btn text-white px-8 py-3 rounded-lg font-semibold inline-flex items-center space-x-2">
+                        <span>📱</span>
+                        <span>Comprar Agora</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Personal -->
+    <div id="modal-personal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('personal')">&times;</span>
+            <div class="gradient-card-3 text-white p-8">
+                <div class="text-center">
+                    <div class="text-6xl mb-4">💪</div>
+                    <h2 class="text-3xl font-bold mb-4">FitTracker Pro</h2>
+                    <p class="text-xl mb-6">Para Personal Trainers</p>
+                </div>
+            </div>
+            <div class="p-8">
+                <h3 class="text-2xl font-bold mb-4">O que está incluído:</h3>
+                <div class="grid md:grid-cols-2 gap-6 mb-8">
+                    <div>
+                        <h4 class="font-semibold mb-2">🏋️ Diário de Treinos</h4>
+                        <ul class="text-sm text-gray-600 space-y-1">
+                            <li>• Registro de exercícios</li>
+                            <li>• Cargas e repetições</li>
+                            <li>• Tempo de descanso</li>
+                            <li>• Sensações pós-treino</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold mb-2">📸 Evolução Visual</h4>
+                        <ul class="text-sm text-gray-600 space-y-1">
+                            <li>• Fotos de progresso</li>
+                            <li>• Medidas corporais</li>
+                            <li>• Gráficos de evolução</li>
+                            <li>• Relatórios motivacionais</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="text-center">
+                    <div class="text-3xl font-bold text-green-600 mb-2">R$ 97</div>
+                    <div class="text-gray-500 line-through mb-4">De R$ 277</div>
+                    <a href="https://wa.me/5512997902394?text=Quero%20o%20FitTracker%20Pro%20para%20Personal%20Trainers%20por%20R$%2097!" class="whatsapp-btn text-white px-8 py-3 rounded-lg font-semibold inline-flex items-center space-x-2">
+                        <span>📱</span>
+                        <span>Comprar Agora</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Coach -->
+    <div id="modal-coach" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('coach')">&times;</span>
+            <div class="gradient-card-4 text-white p-8">
+                <div class="text-center">
+                    <div class="text-6xl mb-4">🎯</div>
+                    <h2 class="text-3xl font-bold mb-4">GoalTracker Pro</h2>
+                    <p class="text-xl mb-6">Para Coaches</p>
+                </div>
+            </div>
+            <div class="p-8">
+                <h3 class="text-2xl font-bold mb-4">O que está incluído:</h3>
+                <div class="grid md:grid-cols-2 gap-6 mb-8">
+                    <div>
+                        <h4 class="font-semibold mb-2">🎯 Gestão de Metas</h4>
+                        <ul class="text-sm text-gray-600 space-y-1">
+                            <li>• Definição de objetivos</li>
+                            <li>• Planos de ação detalhados</li>
+                            <li>• Marcos e prazos</li>
+                            <li>• Acompanhamento diário</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold mb-2">📊 Análise de Progresso</h4>
+                        <ul class="text-sm text-gray-600 space-y-1">
+                            <li>• Relatórios de desempenho</li>
+                            <li>• Identificação de obstáculos</li>
+                            <li>• Celebração de conquistas</li>
+                            <li>• Ajustes estratégicos</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="text-center">
+                    <div class="text-3xl font-bold text-green-600 mb-2">R$ 127</div>
+                    <div class="text-gray-500 line-through mb-4">De R$ 297</div>
+                    <a href="https://wa.me/5512997902394?text=Quero%20o%20GoalTracker%20Pro%20para%20Coaches%20por%20R$%20127!" class="whatsapp-btn text-white px-8 py-3 rounded-lg font-semibold inline-flex items-center space-x-2">
+                        <span>📱</span>
+                        <span>Comprar Agora</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Fisioterapeuta -->
+    <div id="modal-fisioterapeuta" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('fisioterapeuta')">&times;</span>
+            <div class="gradient-card-5 text-gray-800 p-8">
+                <div class="text-center">
+                    <div class="text-6xl mb-4">🏥</div>
+                    <h2 class="text-3xl font-bold mb-4">FisioTracker Pro</h2>
+                    <p class="text-xl mb-6">Para Fisioterapeutas</p>
+                </div>
+            </div>
+            <div class="p-8">
+                <h3 class="text-2xl font-bold mb-4">O que está incluído:</h3>
+                <div class="grid md:grid-cols-2 gap-6 mb-8">
+                    <div>
+                        <h4 class="font-semibold mb-2">🏃 Exercícios Domiciliares</h4>
+                        <ul class="text-sm text-gray-600 space-y-1">
+                            <li>• Guia de exercícios ilustrado</li>
+                            <li>• Registro de execução</li>
+                            <li>• Tempo e repetições</li>
+                            <li>• Dificuldades encontradas</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold mb-2">📉 Controle de Dor</h4>
+                        <ul class="text-sm text-gray-600 space-y-1">
+                            <li>• Escala de dor diária</li>
+                            <li>• Localização específica</li>
+                            <li>• Fatores desencadeantes</li>
+                            <li>• Evolução do tratamento</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="text-center">
+                    <div class="text-3xl font-bold text-green-600 mb-2">R$ 97</div>
+                    <div class="text-gray-500 line-through mb-4">De R$ 267</div>
+                    <a href="https://wa.me/5512997902394?text=Quero%20o%20FisioTracker%20Pro%20para%20Fisioterapeutas%20por%20R$%2097!" class="whatsapp-btn text-white px-8 py-3 rounded-lg font-semibold inline-flex items-center space-x-2">
+                        <span>📱</span>
+                        <span>Comprar Agora</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Modal Functions
+        function openModal(profession) {
+            document.getElementById('modal-' + profession).style.display = 'block';
+            document.body.style.overflow = 'hidden';
+        }
+        
+        function closeModal(profession) {
+            document.getElementById('modal-' + profession).style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+        
+        // Close modal when clicking outside
+        window.onclick = function(event) {
+            const modals = document.querySelectorAll('.modal');
+            modals.forEach(modal => {
+                if (event.target === modal) {
+                    modal.style.display = 'none';
+                    document.body.style.overflow = 'auto';
+                }
+            });
+        }
+        
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'976ce7efa76a80fe',t:'MTc1NjQ3OTUwMC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
